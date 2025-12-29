@@ -1,0 +1,6 @@
+# Vercel ignore file
+# This file tells Vercel what to ignore during deployment
+
+# Don't ignore .next in production builds
+!.next
+
